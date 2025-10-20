@@ -1,0 +1,27 @@
+.benefits-img {
+    width: 100%;
+    height: 344px;
+    border-radius: 20px;
+
+
+}
+
+.benefits-card>div {
+    position: relative;
+}
+
+.benefits-span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 22px;
+    padding: 15px 70px 15px 15px;
+}
+
+.benefits-num {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    font-size: 22px;
+    padding: 15px;
+}

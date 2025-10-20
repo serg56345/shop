@@ -1,0 +1,17 @@
+<section class="reviews">
+
+    <div class="container">
+        <h2 class="reviews__title title">Відгуки</h2>
+        <div class="revies__cards">
+            <div class="swiper reviews-swiper">
+                <div class="swiper-wrapper">
+                    @@loop('blocks/reviews-img.html', './../data/reviews.json')
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+            </div>
+
+        </div>
+    </div>
+</section>

@@ -1,0 +1,15 @@
+<section class="benefits">
+
+    <div class="container">
+        <h2 class="benefits__title title">Наші переваги</h2>
+        <div class="swiper benefits-swiper">
+
+            <div class="swiper-wrapper swiper__wrapper ">
+                @@loop('blocks/benefits-card.html','./../data/benefits.json')
+            </div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+
+    </div>
+</section>

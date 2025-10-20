@@ -1,0 +1,16 @@
+.nav {
+	font-size: 16px;
+
+}
+
+.nav__list {
+	display: flex;
+	column-gap: 30px;
+	padding-right: 180px;
+}
+
+.active {
+	font-size: 16px;
+	color: #fff;
+	font-family: "Inter Tight", serif;
+}

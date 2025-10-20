@@ -1,0 +1,77 @@
+.header {
+	background-color: #0b0b0b;
+	padding: 16px 0;
+	position: fixed;
+	width: 100%;
+	z-index: 100;
+
+
+
+	&__row {
+		display: flex;
+		justify-content: flex-start;
+		align-items: center;
+	}
+}
+
+.header__nav {
+	padding-left: 40px;
+}
+
+.header__nav-btn {
+	display: none;
+}
+
+
+
+header.scrolled {
+	background-color: #333333;
+	/* Колір хедера після скролінгу */
+	color: black;
+}
+
+.acaunt {
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	padding-left: 40px;
+}
+
+
+.header__search {
+	display: inline-block;
+	animation: scaleSearch 3s infinite ease-in-out;
+	padding: 5px;
+	overflow: hidden;
+}
+
+@keyframes scaleSearch {
+	0% {
+		transform: scale(1);
+
+	}
+
+	50% {
+		transform: scale(1.1);
+
+	}
+
+	100% {
+		transform: scale(1);
+	}
+}
+
+.search-form__input {
+	padding: 10px;
+	font-size: 16px;
+	font-weight: 400;
+	border-radius: 24px;
+	border: 1px solid #d9d4d4;
+	outline: none;
+	background-color: #fff;
+	color: #1F1F1F;
+	transition: all 0.3s ease;
+	width: 100%;
+	box-sizing: border-box;
+
+}

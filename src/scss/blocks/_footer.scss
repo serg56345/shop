@@ -1,0 +1,62 @@
+.footer {
+	margin-top: 88px;
+	background-color: #000000;
+	padding: 50px 0;
+	font-size: 32px;
+	color: #fff;
+
+
+
+	a {
+		// color: var(--link-color);
+		color: #fff;
+		text-decoration: none;
+	}
+
+	@media (max-width: 1200px) {
+		font-size: 26px;
+	}
+}
+
+.footer__row {
+	display: grid;
+	grid-template-columns: 1fr 3fr 1fr;
+
+}
+
+.contacts,
+.social {
+	display: flex;
+	flex-direction: column;
+}
+
+.contacts a,
+.social a,
+.business p,
+.address {
+	margin-bottom: 12px;
+}
+
+.contacts a,
+.address {
+	font-size: 22px;
+}
+
+.gmail,
+.business {
+	font-size: 16px;
+}
+
+.social {
+	font-size: 18px;
+}
+
+.social a:hover {
+	color: #7c7777;
+	/* кольор при наведенні на соціальні мережі */
+}
+
+.contacts a:hover {
+	color: #7c7777;
+	/* кольор при наведенні на соціальні мережі */
+}

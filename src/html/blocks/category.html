@@ -1,0 +1,10 @@
+<section class="category">
+    <div class="container">
+        <h2 class="category__title title">Категорії</h2>
+        <div class="category__products">
+            <!-- @@include('blocks/category-card.html')-->
+            @@loop('blocks/category-card.html', './../data/category.json')
+        </div>
+
+    </div>
+</section>
